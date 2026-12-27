@@ -1,0 +1,385 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FreshBasket AI — Mobile Storefront</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="1fe8475931fd894e===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-emerald': '#16A34A',
+        'brand-forest': '#15803D',
+        'brand-mint': '#DCFCE7',
+        'badge-amber': '#F59E0B',
+        'on-badge-amber': '#181D17',
+        'success': '#16A34A',
+        'warning': '#D97706',
+        'light-primary': '#00652C',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#15803D',
+        'light-on-primary-container': '#D3FFD5',
+        'light-secondary': '#436648',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#C4EDC6',
+        'light-on-secondary-container': '#14371D',
+        'light-tertiary': '#97344A',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#B64C62',
+        'light-on-tertiary-container': '#FFF1F1',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#F6FBF2',
+        'light-on-background': '#181D17',
+        'light-surface': '#F6FBF2',
+        'light-surface-dim': '#D6DCD3',
+        'light-surface-bright': '#FFFFFF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F0F5EC',
+        'light-surface-container': '#EAEFE6',
+        'light-surface-container-high': '#E4EAE1',
+        'light-surface-container-highest': '#DFE4DB',
+        'light-on-surface': '#181D17',
+        'light-surface-variant': '#DAE6D7',
+        'light-on-surface-variant': '#3F493F',
+        'light-outline': '#6F7A6E',
+        'light-outline-variant': '#BECABC',
+        'light-inverse-surface': '#2C322C',
+        'light-inverse-on-surface': '#EDF2E9',
+        'light-inverse-primary': '#79DB8D',
+        'dark-primary': '#79DB8D',
+        'dark-on-primary': '#003916',
+        'dark-primary-container': '#15803D',
+        'dark-on-primary-container': '#D3FFD5',
+        'dark-secondary': '#A9D0AB',
+        'dark-on-secondary': '#14371D',
+        'dark-secondary-container': '#2E5134',
+        'dark-on-secondary-container': '#C4EDC6',
+        'dark-tertiary': '#FFB2BD',
+        'dark-on-tertiary': '#630A25',
+        'dark-tertiary-container': '#B64C62',
+        'dark-on-tertiary-container': '#FFF1F1',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#0F1510',
+        'dark-on-background': '#DFE4DB',
+        'dark-surface': '#0F1510',
+        'dark-surface-dim': '#0F1510',
+        'dark-surface-bright': '#353B34',
+        'dark-surface-container-lowest': '#0A0F0A',
+        'dark-surface-container-low': '#181D17',
+        'dark-surface-container': '#1B211B',
+        'dark-surface-container-high': '#262B26',
+        'dark-surface-container-highest': '#313630',
+        'dark-on-surface': '#DFE4DB',
+        'dark-surface-variant': '#3F493F',
+        'dark-on-surface-variant': '#BECABC',
+        'dark-outline': '#889487',
+        'dark-outline-variant': '#3F493F',
+        'dark-inverse-surface': '#DFE4DB',
+        'dark-inverse-on-surface': '#2C322C',
+        'dark-inverse-primary': '#006D30',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '10px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '20px',
+        '2xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '32px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Poppins"', 'sans-serif'],
+        'headline': ['"Poppins"', 'sans-serif'],
+        'body': ['"Poppins"', 'sans-serif'],
+        'label': ['"Poppins"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '46px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.15px', fontWeight: '600' }],
+        'headline-sm': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.2px', fontWeight: '500' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0.5px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '250ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Spline+Sans+Mono:wght@600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined {
+      display: inline-block;
+      width: 1em;
+      height: 1em;
+      line-height: 1 !important;
+      box-sizing: content-box;
+      overflow: hidden;
+      white-space: nowrap;
+      direction: ltr;
+      vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+
+  <div class="min-h-screen flex flex-col bg-gradient-to-b from-light-secondary-container/40 via-light-surface to-light-surface-bright pb-24">
+
+    <!-- Mobile Top Header (Inspired by attached sample pic) -->
+    <header class="px-gutter-lg pt-gutter-lg pb-gutter-md flex flex-col gap-gutter-md bg-gradient-to-b from-light-secondary-container/60 to-transparent">
+      <div class="flex items-center justify-between">
+        <div>
+          <p class="font-label text-label-sm text-light-primary tracking-wide" data-design-text-token="label-sm">DELIVERY IN</p>
+          <div class="flex items-center gap-gutter-xs">
+            <h1 class="font-headline text-display-lg-mobile text-light-on-surface" data-design-text-token="display-lg-mobile">11 minutes</h1>
+            <span class="material-symbols-outlined text-badge-amber" aria-hidden="true">bolt</span>
+          </div>
+          <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Home · RS Puram, Coimbatore</p>
+        </div>
+        <div class="flex items-center gap-gutter-sm">
+          <div class="px-gutter-md py-gutter-xs rounded-full bg-light-surface-bright border border-light-outline-variant shadow-sm font-label text-label-md text-light-on-surface tabular-nums" data-design-text-token="label-md">
+            ₹240
+          </div>
+          <div class="w-9 h-9 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center font-label text-label-md" data-design-text-token="label-md">
+            KS
+          </div>
+        </div>
+      </div>
+
+      <!-- Search Input -->
+      <div class="relative">
+        <span class="material-symbols-outlined absolute left-3 top-1/2 -translate-y-1/2 text-light-on-surface-variant" aria-hidden="true">search</span>
+        <input id="mobile-search" type="search" placeholder="Search &#34;tomato&#34;, &#34;milk&#34;, &#34;millet&#34;" class="w-full pl-10 pr-4 py-gutter-sm rounded-full bg-light-surface-bright border border-light-outline-variant font-body text-body-md text-light-on-surface shadow-sm focus:outline-none focus:ring-2 focus:ring-light-primary">
+      </div>
+    </header>
+
+    <main class="px-gutter-lg flex flex-col gap-gutter-xl">
+
+      <!-- Farm Fresh Promo Banner -->
+      <section class="relative rounded-2xl overflow-hidden bg-gradient-to-r from-light-primary to-light-primary-container text-light-on-primary p-gutter-lg shadow-md min-h-[144px] flex items-center">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrAILd69Ff2GsQkFgV_t2nmJugDz3R9gL0Wd4oUYLXQUlbA46qsgSPvWvbdgg_qPJWcBKP6mkHOXiKDT6PfeEHxmAL9_pi7E-LI-SE7Tkaa91PvrOJVD-w9T-vRuT4Xxul8V7sD6RZwVbaG6_RRuv9wGUGpUiAIdqH6HAJHS5xg_yYirBsji55TKG52apphnlfpoizxinhWtylnKCifrEUyLoD-erGN8aUZTuqYUXsszw4WxYa7WLYQ1yAaCuyk" alt="Fresh organic vegetables" class="absolute inset-0 w-full h-full object-cover opacity-35" data-stitch-original-src="fbdefef1e0574665===../../images/hero_veggies_banner.jpg">
+        <div class="relative z-10 max-w-[220px] flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-sm text-light-on-primary-container" data-design-text-token="label-sm">FARM FRESH</span>
+          <h2 class="font-headline text-headline-md text-light-on-primary" data-design-text-token="headline-md">Flat 30% off on veggies</h2>
+          <button id="mobile-shop-btn" type="button" class="self-start mt-gutter-xs px-gutter-md py-gutter-xs rounded-full bg-badge-amber text-on-badge-amber font-label text-label-sm">
+            <span data-design-text-token="label-sm">Shop now</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Category Photo Tiles -->
+      <section class="grid grid-cols-4 gap-gutter-sm text-center">
+        <button type="button" data-m-cat="Fresh Produce" class="flex flex-col items-center gap-gutter-xs">
+          <div class="w-full aspect-square rounded-xl bg-light-surface-bright border border-light-outline-variant overflow-hidden p-gutter-xs">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAYw1yjgsoQQASCjyl8DrxR_CVAPW0Oyivo4n-MH4NN8cSO1UXKzr_3qPOTPZytjYH8Jb3H_QEkkQepmRrFGbUdPynHJ-gQN29N3AmXXxjofmxKbGH11LMj1pqCnaRUNh3psSU3vzUaWVh-VMmTf5WrlczmKUOcbsOvTBi4YtlqHifPALkFsG2YIJOsgfJti7MkEIfoXU0Mu54F8piJVPRo3YKUvz1VodU4BqmV9SGsho6MpfEu" alt="Vegetables" class="w-full h-full object-cover rounded-lg" data-stitch-original-src="1e14e3d25217740b===../../images/prod_spinach.jpg">
+          </div>
+          <span class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">Veggies</span>
+        </button>
+        <button type="button" data-m-cat="Fresh Produce" class="flex flex-col items-center gap-gutter-xs">
+          <div class="w-full aspect-square rounded-xl bg-light-surface-bright border border-light-outline-variant overflow-hidden p-gutter-xs">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAh4l6Lxtc2iMOiMuSsxofMK3bn9Rye3AdMDi9KPJoxzbNHYy7t_vjEX5Vey5NYverSKuR7si7EKBAwx3PGaZBNgaEMND3A2F_4qAe2zamPBNOaM-2chYkVN_BFqZUJ44JYUpsqHXSVukFW_QI3ylN-7_3bXqjzT_y8c2Uh9_Uouhp66S17eLZaxH9l-7WDgoGHVrrk7qyT2_mYQsbA7hGBa9861gzsoD_AQtdjUZiXmMP42rc" alt="Fruits" class="w-full h-full object-cover rounded-lg" data-stitch-original-src="4fee08cb3f5a9a02===../../images/prod_banana.jpg">
+          </div>
+          <span class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">Fruits</span>
+        </button>
+        <button type="button" data-m-cat="Dairy &amp; Eggs" class="flex flex-col items-center gap-gutter-xs">
+          <div class="w-full aspect-square rounded-xl bg-light-surface-bright border border-light-outline-variant overflow-hidden p-gutter-xs">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCGhRVJwJeRCBMfeCeU6hm_4a9WfM-EoGV0DR74P5tMPPZBZUgR8zsjDjkMdD3AUhvV2grg2C6jmFndLHK_Kqho6AsWh_R7yrcB_IoGo547iACRlVVy8R1F2e6LNCZbqjFJaEqAy0VmQB2lWgnQt1vgX0qmTMGibOM7uBaHpN0uRIgCUvslQ4TrAW2mF2Bwd92YGULN2oViw5gmWiGCBCxsh_Vdv7Ah4knYsfhROtUA35Rc" alt="Dairy" class="w-full h-full object-cover rounded-lg" data-stitch-original-src="bcdc04d104cdf88e===../../images/prod_milk.jpg">
+          </div>
+          <span class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">Dairy</span>
+        </button>
+        <button type="button" data-m-cat="Millets &amp; Staples" class="flex flex-col items-center gap-gutter-xs">
+          <div class="w-full aspect-square rounded-xl bg-light-surface-bright border border-light-outline-variant overflow-hidden p-gutter-xs">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDV6hnFIrD5e3IikFGH1qToIGwuMCsLzuxYnvv1XSeYN-jX8HYhEynUdCk9Al86ijnmJFNvtKVDC0QPE2hBctushKKKQEMS0X1WIRDAH8x8M5Gr7CzAUjMTslfHt1KQ3fth1gubj5pG1s6_JUUgz2kAcix6EtNSPqziBz4pH2puaOyuHiyb4gubZw23kc3k-N5KSS2mog1gFWBSrNqQ0Oz0sskmVqysriKKAwTPXbdYffpsOic" alt="Millets" class="w-full h-full object-cover rounded-lg" data-stitch-original-src="ce93142601561faa===../../images/prod_millets.jpg">
+          </div>
+          <span class="font-label text-label-sm text-light-on-surface" data-design-text-token="label-sm">Millets</span>
+        </button>
+      </section>
+
+      <!-- Best Sellers 2-Column Grid -->
+      <section class="flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <h2 class="font-headline text-headline-sm text-light-on-surface" data-design-text-token="headline-sm">Best sellers</h2>
+          <button id="mobile-reset-cat" type="button" class="font-label text-label-md text-light-primary" data-design-text-token="label-md">See all</button>
+        </div>
+
+        <div id="mobile-product-grid" class="grid grid-cols-2 gap-gutter-md">
+          <!-- Populated by JS -->
+        </div>
+      </section>
+
+      <!-- Live Order Tracking Sheet (Matching attached tracking screen) -->
+      <section class="rounded-2xl bg-light-surface-bright border border-light-outline-variant p-gutter-lg shadow-sm flex flex-col gap-gutter-md">
+        <div class="flex items-center justify-between">
+          <div>
+            <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">Arriving in</p>
+            <h3 class="font-headline text-headline-lg text-light-on-surface tabular-nums" data-design-text-token="headline-lg">9 mins</h3>
+          </div>
+          <span class="px-gutter-md py-gutter-xs rounded-full bg-light-secondary-container text-light-on-secondary-container font-label text-label-sm" data-design-text-token="label-sm">On time</span>
+        </div>
+
+        <div class="grid grid-cols-4 gap-gutter-xs">
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="h-1.5 rounded-full bg-light-primary"></div>
+            <span class="font-label text-label-sm text-light-primary" data-design-text-token="label-sm">Confirmed</span>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="h-1.5 rounded-full bg-light-primary"></div>
+            <span class="font-label text-label-sm text-light-primary" data-design-text-token="label-sm">Packed</span>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="h-1.5 rounded-full bg-light-primary"></div>
+            <span class="font-label text-label-sm text-light-primary" data-design-text-token="label-sm">On way</span>
+          </div>
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="h-1.5 rounded-full bg-light-surface-variant"></div>
+            <span class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Delivered</span>
+          </div>
+        </div>
+
+        <div class="flex items-center justify-between pt-gutter-sm border-t border-light-outline-variant">
+          <div class="flex items-center gap-gutter-sm">
+            <div class="w-9 h-9 rounded-full bg-badge-amber text-on-badge-amber flex items-center justify-center font-label text-label-md" data-design-text-token="label-md">MK</div>
+            <div>
+              <p class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Murugan K</p>
+              <p class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">4.9 ★ · TN 37 BX 4521</p>
+            </div>
+          </div>
+          <button type="button" aria-label="Call rider" class="w-9 h-9 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center">
+            <span class="material-symbols-outlined" style="font-size: 18px;" aria-hidden="true">call</span>
+          </button>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Floating Bottom Green Cart Bar -->
+    <div class="fixed bottom-4 left-1/2 -translate-x-1/2 w-[calc(100%-2rem)] max-w-[358px] rounded-2xl bg-gradient-to-r from-light-primary to-light-primary-container text-light-on-primary px-gutter-lg py-gutter-sm shadow-xl flex items-center justify-between">
+      <div class="flex flex-col">
+        <span id="m-cart-summary" class="font-label text-label-lg tabular-nums" data-design-text-token="label-lg">3 items · ₹286</span>
+        <span id="m-cart-savings" class="font-body text-body-sm text-light-on-primary-container tabular-nums" data-design-text-token="body-sm">You saved ₹74</span>
+      </div>
+      <button type="button" class="inline-flex items-center gap-gutter-xs px-gutter-md py-gutter-xs rounded-xl bg-light-surface-bright text-light-primary font-label text-label-md">
+        <span data-design-text-token="label-md">View cart</span>
+        <span class="material-symbols-outlined" style="font-size: 16px;" aria-hidden="true">chevron_right</span>
+      </button>
+    </div>
+
+  </div>
+
+  <script data-stitch-original-script="6c263c1ee44cb909===../../images/prod_tomatoes.jpg|||294a63a68105ad57===../../images/prod_avocado.jpg|||4fee08cb3f5a9a02===../../images/prod_banana.jpg|||bcdc04d104cdf88e===../../images/prod_milk.jpg|||09f29dfdee8d5427===../../images/prod_paneer.jpg|||ce93142601561faa===../../images/prod_millets.jpg">
+    (function () {
+      const PRODUCTS = [
+        { id: 'm-tomato', name: 'Vine Tomatoes', category: 'Fresh Produce', price: 38, mrp: 52, unit: '500 g', img: 'https://lh3.googleusercontent.com/aida/ALJJyrAa_ABcc83w8oOE56j7koKFgtHZClSutVkYBluGtimCadDsBy8wHvhI-Ulq5vLbeyKRLcx9dKv5MGP5on7hztjdfPcUTsDCcMsw7y8epMa4HSfodyK2OSpuVVVK-4civ9fK5W7mqMtKxIP7xE-FA7Wc1COjXQbRjuDZJPqJZG2cnFUYaafjwcChaNJ9p28VfzbNDGFtA8Ox5nrrHNhC555xuIS2QR0d267yjfefaLsPnfAnXjWK', qty: 1 },
+        { id: 'm-avocado', name: 'Hass Avocado', category: 'Fresh Produce', price: 149, mrp: 199, unit: '2 pcs', img: 'https://lh3.googleusercontent.com/aida/ALJJyrBqwV1Jv13Do58YDLzp5JO-zG09GwL9e17eQExmDvYXqDBIC6nN26bJpgEPIE0qSZhlrG0t3Hvo_OQ4tKF6_euUU51fIkPcD7VENJAu7V4laeMYP0gIV4Qo5N53ZovmYAUW-RZNzQtpsAUCGISg9l5bsxNRitwyydJDwbqj2DpF99-aJ9vkbVTKnkxPGoqljNJD-oNOV2SPOVI2TGwf-KP41Qqtln-PbqktfKUSiVqOfSmwSjE', qty: 0 },
+        { id: 'm-banana', name: 'Robusta Banana', category: 'Fresh Produce', price: 56, mrp: 68, unit: '1 dozen', img: 'https://lh3.googleusercontent.com/aida/ALJJyrAh4l6Lxtc2iMOiMuSsxofMK3bn9Rye3AdMDi9KPJoxzbNHYy7t_vjEX5Vey5NYverSKuR7si7EKBAwx3PGaZBNgaEMND3A2F_4qAe2zamPBNOaM-2chYkVN_BFqZUJ44JYUpsqHXSVukFW_QI3ylN-7_3bXqjzT_y8c2Uh9_Uouhp66S17eLZaxH9l-7WDgoGHVrrk7qyT2_mYQsbA7hGBa9861gzsoD_AQtdjUZiXmMP42rc', qty: 1 },
+        { id: 'm-milk', name: 'Farm Toned Milk', category: 'Dairy & Eggs', price: 68, mrp: 75, unit: '1 L', img: 'https://lh3.googleusercontent.com/aida/ALJJyrCGhRVJwJeRCBMfeCeU6hm_4a9WfM-EoGV0DR74P5tMPPZBZUgR8zsjDjkMdD3AUhvV2grg2C6jmFndLHK_Kqho6AsWh_R7yrcB_IoGo547iACRlVVy8R1F2e6LNCZbqjFJaEqAy0VmQB2lWgnQt1vgX0qmTMGibOM7uBaHpN0uRIgCUvslQ4TrAW2mF2Bwd92YGULN2oViw5gmWiGCBCxsh_Vdv7Ah4knYsfhROtUA35Rc', qty: 1 },
+        { id: 'm-paneer', name: 'Malai Paneer', category: 'Dairy & Eggs', price: 95, mrp: 115, unit: '200 g', img: 'https://lh3.googleusercontent.com/aida/ALJJyrCP0Zyr4HplGtYDP_CNMiSgt0uhEy0djAEMfGk2jchou0Y0HHglQG4vCvSg92z-ejfQsIO2n4smNtdCXVFFaYzoYLkCzP9ny-NnggRgRZOp9xXyeKKKy7dWPT7YNd3z_S4PvhJ_3pfK4pArbROOiG8Zr_SzTzogz-YkOeYTb5fKxoREZZR9iWyzlgqIRdjb8V6YS5FtLT-sNj5WdJYLTeIBguZSgsTpmft-u-_fSyw-t9AMVj4', qty: 0 },
+        { id: 'm-millets', name: 'Foxtail Millet', category: 'Millets & Staples', price: 85, mrp: 110, unit: '500 g', img: 'https://lh3.googleusercontent.com/aida/ALJJyrDV6hnFIrD5e3IikFGH1qToIGwuMCsLzuxYnvv1XSeYN-jX8HYhEynUdCk9Al86ijnmJFNvtKVDC0QPE2hBctushKKKQEMS0X1WIRDAH8x8M5Gr7CzAUjMTslfHt1KQ3fth1gubj5pG1s6_JUUgz2kAcix6EtNSPqziBz4pH2puaOyuHiyb4gubZw23kc3k-N5KSS2mog1gFWBSrNqQ0Oz0sskmVqysriKKAwTPXbdYffpsOic', qty: 0 }
+      ];
+
+      let filterCat = 'All';
+      let query = '';
+
+      function render() {
+        const list = PRODUCTS.filter(p => (filterCat === 'All' || p.category === filterCat) && p.name.toLowerCase().includes(query.toLowerCase()));
+        document.getElementById('mobile-product-grid').innerHTML = list.map(p => {
+          const disc = Math.round(((p.mrp - p.price) / p.mrp) * 100);
+          const btn = p.qty > 0
+            ? '<div class="inline-flex items-center gap-gutter-xs rounded-md bg-light-primary text-light-on-primary px-gutter-xs py-gutter-xs">' +
+                '<button type="button" data-m-dec="' + p.id + '" class="w-5 h-5 font-label text-label-md">-</button>' +
+                '<span class="font-label text-label-sm tabular-nums">' + p.qty + '</span>' +
+                '<button type="button" data-m-inc="' + p.id + '" class="w-5 h-5 font-label text-label-md">+</button>' +
+              '</div>'
+            : '<button type="button" data-m-inc="' + p.id + '" class="px-gutter-md py-gutter-xs rounded-md border border-light-primary text-light-primary font-label text-label-sm">ADD</button>';
+
+          return '<article class="rounded-xl bg-light-surface-bright border border-light-outline-variant p-gutter-sm shadow-sm flex flex-col justify-between gap-gutter-xs">' +
+            '<div>' +
+              '<div class="relative rounded-lg bg-light-surface-container-low aspect-square overflow-hidden mb-gutter-xs">' +
+                '<img src="' + p.img + '" alt="' + p.name + '" class="w-full h-full object-cover" />' +
+                '<span class="absolute top-1.5 left-1.5 px-gutter-xs py-0.5 rounded-sm bg-badge-amber text-on-badge-amber font-label text-label-sm">' + disc + '% OFF</span>' +
+              '</div>' +
+              '<p class="font-label text-label-sm text-light-primary">11 MINS · ' + p.unit + '</p>' +
+              '<h3 class="font-headline text-label-md text-light-on-surface">' + p.name + '</h3>' +
+            '</div>' +
+            '<div class="flex items-center justify-between pt-gutter-xs">' +
+              '<div>' +
+                '<span class="font-headline text-label-lg text-light-on-surface tabular-nums">₹' + p.price + '</span> ' +
+                '<span class="font-body text-body-sm text-light-on-surface-variant line-through tabular-nums">₹' + p.mrp + '</span>' +
+              '</div>' +
+              btn +
+            '</div>' +
+          '</article>';
+        }).join('');
+
+        let count = 0, total = 0, savings = 0;
+        PRODUCTS.forEach(p => {
+          if (p.qty > 0) {
+            count += p.qty;
+            total += p.price * p.qty;
+            savings += (p.mrp - p.price) * p.qty;
+          }
+        });
+        document.getElementById('m-cart-summary').textContent = count + ' items · ₹' + total;
+        document.getElementById('m-cart-savings').textContent = 'You saved ₹' + savings;
+      }
+
+      document.addEventListener('click', function (e) {
+        const inc = e.target.closest('[data-m-inc]');
+        if (inc) { const p = PRODUCTS.find(x => x.id === inc.getAttribute('data-m-inc')); if (p) { p.qty++; render(); } return; }
+        const dec = e.target.closest('[data-m-dec]');
+        if (dec) { const p = PRODUCTS.find(x => x.id === dec.getAttribute('data-m-dec')); if (p) { p.qty = Math.max(0, p.qty - 1); render(); } return; }
+        const cat = e.target.closest('[data-m-cat]');
+        if (cat) { filterCat = cat.getAttribute('data-m-cat'); render(); }
+      });
+
+      document.getElementById('mobile-reset-cat').addEventListener('click', () => { filterCat = 'All'; render(); });
+      document.getElementById('mobile-search').addEventListener('input', (e) => { query = e.target.value; render(); });
+
+      render();
+    })();
+  </script>
+
+
+</body></html>

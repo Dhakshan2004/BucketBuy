@@ -1,0 +1,187 @@
+@import "tailwindcss";
+
+@theme {
+  /* Modern Botanical & Harvest Brand Tokens */
+  --color-brand-emerald: #10B981;
+  --color-brand-forest: #0B3A22;
+  --color-brand-obsidian: #0A1F14;
+  --color-brand-mint: #D1FAE5;
+  --color-badge-amber: #F59E0B;
+  --color-badge-amber-bright: #FBBF24;
+  --color-on-badge-amber: #131B14;
+  --color-success: #059669;
+  --color-warning: #D97706;
+
+  /* Crisp Porcelain & Sage Surfaces */
+  --color-light-primary: #066E36;
+  --color-light-on-primary: #FFFFFF;
+  --color-light-primary-container: #0D8A47;
+  --color-light-on-primary-container: #D3FCE1;
+  --color-light-secondary: #2F5D42;
+  --color-light-on-secondary: #FFFFFF;
+  --color-light-secondary-container: #D8F5E2;
+  --color-light-on-secondary-container: #0D321D;
+  --color-light-tertiary: #A42B47;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #C23C59;
+  --color-light-on-tertiary-container: #FFF1F3;
+  --color-light-error: #B91C1C;
+  --color-light-on-error: #FFFFFF;
+  --color-light-error-container: #FEE2E2;
+  --color-light-on-error-container: #7F1D1D;
+  --color-light-background: #F6F9F4;
+  --color-light-on-background: #101A13;
+  --color-light-surface: #F6F9F4;
+  --color-light-surface-dim: #D6DDD3;
+  --color-light-surface-bright: #FFFFFF;
+  --color-light-surface-container-lowest: #FFFFFF;
+  --color-light-surface-container-low: #EFF4EC;
+  --color-light-surface-container: #E7EEE4;
+  --color-light-surface-container-high: #DEE7DA;
+  --color-light-surface-container-highest: #D5E0D0;
+  --color-light-on-surface: #101A13;
+  --color-light-surface-variant: #DBE7D8;
+  --color-light-on-surface-variant: #445348;
+  --color-light-outline: #6B7B6F;
+  --color-light-outline-variant: #CFDACC;
+  --color-light-inverse-surface: #102418;
+  --color-light-inverse-on-surface: #EFF5EC;
+  --color-light-inverse-primary: #6EE7B7;
+
+  /* Expressive Typography Pairing */
+  --font-display: "Bricolage Grotesque", "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-headline: "Bricolage Grotesque", "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-body: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-label: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "Spline Sans Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Spacing tokens */
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 12px;
+  --spacing-gutter-lg: 16px;
+  --spacing-gutter-xl: 24px;
+  --spacing-section: 32px;
+  --spacing-page-margin: 20px;
+
+  /* Refined Shadows */
+  --shadow-card: 0 1px 2px rgb(10 31 20 / 0.04), 0 6px 18px -10px rgb(10 31 20 / 0.12);
+  --shadow-card-hover: 0 12px 28px -12px rgb(6 110 54 / 0.22), 0 2px 6px rgb(10 31 20 / 0.05);
+  --shadow-dark-card: 0 18px 40px -16px rgb(8 28 17 / 0.55);
+  --shadow-float: 0 16px 38px -10px rgb(6 68 34 / 0.48), 0 4px 12px rgb(10 31 20 / 0.18);
+}
+
+@layer base {
+  html {
+    font-family: var(--font-body);
+    background-color: var(--color-light-surface);
+    color: var(--color-light-on-surface);
+    scroll-behavior: smooth;
+  }
+
+  button,
+  select,
+  input,
+  textarea {
+    font-family: inherit;
+  }
+
+  button:focus-visible,
+  select:focus-visible,
+  input:focus-visible,
+  textarea:focus-visible {
+    outline: 2px solid var(--color-light-primary);
+    outline-offset: 2px;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+.surface-card {
+  box-shadow: var(--shadow-card);
+}
+
+.surface-card-hover:hover {
+  box-shadow: var(--shadow-card-hover);
+}
+
+.surface-dark-elevated {
+  box-shadow: var(--shadow-dark-card);
+}
+
+.surface-float {
+  box-shadow: var(--shadow-float);
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Native dialog slide-in / fade polish */
+dialog::backdrop {
+  background-color: rgb(10 31 20 / 0.48);
+  backdrop-filter: blur(4px);
+}
+
+dialog[open].drawer-right {
+  animation: slideInRight 220ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+dialog[open].modal-center {
+  animation: modalFadeIn 180ms cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes slideInRight {
+  from {
+    transform: translateX(28px);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes modalFadeIn {
+  from {
+    transform: translateY(12px) scale(0.98);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0) scale(1);
+    opacity: 1;
+  }
+}
+
+@keyframes toastIn {
+  from {
+    transform: translateY(12px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+.toast-enter {
+  animation: toastIn 200ms cubic-bezier(0.16, 1, 0.3, 1);
+}
